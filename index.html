@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KK Drive Backup</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1f2328; --bg: #ffffff; --muted: #59636e; --link: #0969da; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6edf3; --bg: #0d1117; --muted: #9198a1; --link: #4493f8; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif; }
+  main { max-width: 40rem; margin: 0 auto; padding: 3rem 1rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
+  p, li { color: var(--fg); }
+  .en { color: var(--muted); }
+  a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+  <h1>KK Drive Backup</h1>
+  <p>這是一個私人使用的備份工具。它由擁有者自行操作，把自己伺服器上已加密的備份檔，存放到擁有者自己的 Google 雲端硬碟中的指定資料夾。</p>
+  <p class="en">KK Drive Backup is a private, single-owner tool. Its owner uses it to store already-encrypted backup files from their own server in a designated folder of their own Google Drive.</p>
+
+  <h2>它做什麼 · What it does</h2>
+  <ul>
+    <li>只上傳與讀回由這個工具自己建立的檔案（Google Drive <code>drive.file</code> 權限）。<br><span class="en">Uploads and reads back only files that this tool itself created (Google Drive <code>drive.file</code> scope).</span></li>
+    <li>檔案在離開伺服器前已經加密，Google 與任何第三方都無法讀取內容。<br><span class="en">Files are encrypted before they leave the server; neither Google nor any third party can read their contents.</span></li>
+    <li>不對外提供服務，不開放其他使用者登入。<br><span class="en">It offers no public service and no sign-in for other users.</span></li>
+  </ul>
+
+  <p><a href="privacy.html">隱私權政策 · Privacy Policy</a></p>
+</main>
+</body>
+</html>
